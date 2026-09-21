@@ -1,7 +1,7 @@
 # UC-04: Manage Exhibits / POIs (CRUD)
 
 ## Document Metadata
-  <img width="765" height="286" alt="Use Case Diagram1" src="https://github.com/user-attachments/assets/376dc412-daec-4cc8-8290-37cf765279a3" />
+  
 
 <p align="center">
     img width="765" height="286" alt="Use Case Diagram1" src="https://github.com/user-attachments/assets/376dc412-daec-4cc8-8290-37cf765279a3" />
@@ -80,3 +80,14 @@
   1. System highlights invalid or missing fields (e.g., missing description text, coordinates outside map boundaries, unsupported image format or oversized file).
   2. System displays error message prompting Admin to correct the inputs.
   3. System retains already entered form data and waits for Admin to resubmit (Returns to **Step 6** of Main Event or **Step 3** of A1).
+
+
+
+
+### Activity Diagram
+
+<p align="center">
+    
+   <img width="726" height="907" alt="Activity Diagram1" src="https://github.com/user-attachments/assets/68c19f1b-4f4a-42be-8906-9d4f39d1e7a8" />
+
+</p>
