@@ -4,7 +4,7 @@
   
 
 <p align="center">
-    img width="765" height="286" alt="Use Case Diagram1" src="https://github.com/user-attachments/assets/376dc412-daec-4cc8-8290-37cf765279a3" />
+    <img width="765" height="286" alt="Use Case Diagram1" src="https://github.com/user-attachments/assets/376dc412-daec-4cc8-8290-37cf765279a3" />
 </p>
 
 | Field | Details |
