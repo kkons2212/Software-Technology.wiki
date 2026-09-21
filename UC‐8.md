@@ -1,9 +1,8 @@
 
 # UC-08: Auto-translate POI Content
-<p align="center">
-    
-    <img width="725" height="522" alt="Use Case Diagram1" src="https://github.com/user-attachments/assets/731c69e2-e23c-409b-85af-3f767e1b4cbe" />
 
+<p align="center"> 
+    <img width="725" height="522" alt="Use Case Diagram1" src="https://github.com/user-attachments/assets/731c69e2-e23c-409b-85af-3f767e1b4cbe" />
 </p>
 
 
