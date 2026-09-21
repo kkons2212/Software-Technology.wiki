@@ -73,5 +73,5 @@
 ### Activity Diagram
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/48feb7c1-ebcd-470d-b694-bb6769d92215" width="600" alt="Activity Diagram UC-09">
+  <img src="https://github.com/user-attachments/assets/48feb7c1-ebcd-470d-b694-bb6769d92215" width="600" alt="UC-09 Activity Diagram">
 </p>
