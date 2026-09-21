@@ -72,3 +72,13 @@
   2. System updates POI translation status flag in Database to `TRANSLATION_FAILED`.
   3. System skips triggering UC-09 for missing translations to prevent cascading failures.
   4. System notifies Admin Dashboard via system log alert so Admin can manually retry translation later.
+
+
+
+### Activity Diagram
+
+<p align="center"> 
+    
+    <img width="1155" height="931" alt="Activity Diagram1" src="https://github.com/user-attachments/assets/ac6c4ccb-6dda-4c59-bd26-a63514dafa2b" />
+
+</p>
