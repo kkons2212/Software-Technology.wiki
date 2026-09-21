@@ -1,146 +1,114 @@
-# Use Case Specification – UC-XX
+# Use Case Specification
 
-## 1. General Information
-
-| Field | Description |
+| **Use Case Number:** | UC-XX |
 |---|---|
-| **Use Case ID** | UC-XX |
-| **Use Case Name** | [Tên Use Case] |
-| **Primary Actor** | [Actor chính] |
-| **Secondary / System Actors** | [Các actor phụ / hệ thống liên quan] |
-| **Priority** | [High / Medium / Low] |
-| **Maturity** | [Focused / Essential / Fully Described] |
-| **Trigger** | [Sự kiện kích hoạt Use Case] |
+| **Use Case Name:** | [Tên Use Case] |
+| **Actor(s):** | [Actor chính] |
+| **Maturity:** | Focused |
+| **Summary:** | [Mô tả ngắn gọn Use Case] |
 
 ---
 
-## 2. Brief Description
+## Basic Course of Events
 
-[Mô tả ngắn gọn mục đích của Use Case và hệ thống thực hiện những gì.]
-
----
-
-## 3. Preconditions
-
-Các điều kiện phải được thỏa mãn trước khi Use Case bắt đầu:
-
-1. [Precondition 1]
-2. [Precondition 2]
-3. [Precondition 3]
-
----
-
-## 4. Basic Course of Events
-
-| Step | Actor Action | System Response |
-|---|---|---|
-| 1 | [Hành động của Actor] | [Phản hồi của hệ thống] |
-| 2 | [Hành động của Actor] | [Phản hồi của hệ thống] |
-| 3 | [Hành động của Actor] | [Phản hồi của hệ thống] |
-| 4 | [Hành động của Actor] | [Phản hồi của hệ thống] |
-| 5 | [Hành động của Actor] | [Phản hồi của hệ thống] |
+| **Actor Actions** | **System Response** |
+|---|---|
+| 1. [Actor thực hiện hành động đầu tiên.] | |
+| | 2. [Hệ thống phản hồi.] |
+| 3. [Actor thực hiện hành động tiếp theo.] | |
+| | 4. [Hệ thống phản hồi.] |
+| 5. [Actor thực hiện hành động tiếp theo.] | |
+| | 6. [Hệ thống phản hồi.] |
+| 7. [Actor thực hiện hành động.] | |
+| | 8. [Hệ thống xử lý và phản hồi.] |
 
 ---
 
-## 5. Alternative Paths
+## Alternative Paths
 
 ### A1. [Tên Alternative Path]
 
-**Condition:** [Điều kiện xảy ra]
-
-1. [Actor thực hiện hành động]
-2. [System phản hồi]
-3. [Tiếp tục tại Step X của Basic Course]
+| **Actor Actions** | **System Response** |
+|---|---|
+| 1. [Actor thực hiện hành động thay thế.] | |
+| | 2. [Hệ thống phản hồi.] |
+| 3. [Actor tiếp tục thực hiện hành động.] | |
+| | [Return to Step X of the Basic Course of Events.] |
 
 ### A2. [Tên Alternative Path]
 
-**Condition:** [Điều kiện xảy ra]
+[Actor có khả năng thực hiện một hành động khác...]
 
-1. [Actor thực hiện hành động]
-2. [System phản hồi]
-3. [Tiếp tục tại Step X của Basic Course]
+### A3. [Tên Alternative Path]
+
+[Actor có khả năng hủy / thay đổi thao tác...]
+
+### A4. [Tên Alternative Path]
+
+[Actor có khả năng thực hiện lại thao tác...]
 
 ---
 
-## 6. Exception Paths
+## Exception Paths
 
 ### E1. [Tên Exception]
 
-**Condition:** [Điều kiện gây ra lỗi]
+[Điều kiện gây ra exception và cách hệ thống xử lý.]
 
-1. [Hệ thống phát hiện lỗi]
-2. [Hệ thống hiển thị thông báo lỗi]
-3. [Use Case kết thúc / quay lại Step X]
+[Return to Basic Flow Step X.]
 
 ### E2. [Tên Exception]
 
-**Condition:** [Điều kiện gây ra lỗi]
+[Nếu hệ thống không thể thực hiện thao tác...]
 
-1. [Hệ thống xử lý lỗi]
-2. [Hệ thống thông báo cho Actor]
-3. [Actor có thể thử lại]
+[Return to Alternative Path A1.]
 
 ---
 
-## 7. Extension Points
+## Extension Points
 
-| Extension Point | Description |
-|---|---|
-| [Extension Point 1] | [Mô tả chức năng có thể mở rộng] |
-| [Extension Point 2] | [Mô tả chức năng có thể mở rộng] |
+### [Tên Extension Point]
 
----
-
-## 8. Postconditions
-
-Sau khi Use Case kết thúc:
-
-1. [Kết quả 1]
-2. [Kết quả 2]
-3. [Kết quả 3]
+[Mô tả chức năng có thể được mở rộng tại đây.]
 
 ---
 
-## 9. Assumptions
+## Triggers
 
-- [Giả định 1]
-- [Giả định 2]
-- [Giả định 3]
+[Actor thực hiện hành động hoặc sự kiện nào để kích hoạt Use Case.]
 
 ---
 
-## 10. Business Rules
+## Assumptions
 
-| Rule | Description |
-|---|---|
-| BR-01 | [Quy tắc nghiệp vụ] |
-| BR-02 | [Quy tắc nghiệp vụ] |
+[Những giả định được đặt ra khi thực hiện Use Case.]
 
 ---
 
-## 11. Related Use Cases
+## Preconditions
 
-- [UC-XX – Tên Use Case]
-- [UC-XX – Tên Use Case]
-
----
-
-## 12. Notes
-
-[Ghi chú bổ sung nếu có.]
+[Những điều kiện phải được thỏa mãn trước khi Use Case bắt đầu.]
 
 ---
 
-## 13. References
+## Post Conditions
 
-- [Tài liệu / nguồn tham khảo]
+[Kết quả hoặc trạng thái của hệ thống sau khi Use Case hoàn thành.]
 
 ---
 
-## 14. Author & Date
+## Reference: Business Rules
 
-| Field | Information |
-|---|---|
-| **Author** | [Tên người thực hiện] |
-| **Created Date** | [DD/MM/YYYY] |
-| **Last Updated** | [DD/MM/YYYY] |
+[BR-01, BR-02, BR-03...]
+
+---
+
+## Author(s)
+
+[XXXXX]
+
+---
+
+## Date
+
+[DD-MM-YY]
