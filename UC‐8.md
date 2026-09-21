@@ -78,7 +78,5 @@
 ### Activity Diagram
 
 <p align="center"> 
-    
-    <img width="1155" height="931" alt="Activity Diagram1" src="https://github.com/user-attachments/assets/ac6c4ccb-6dda-4c59-bd26-a63514dafa2b" />
-
+   <img width="1155" height="931" alt="Activity Diagram1" src="https://github.com/user-attachments/assets/ac6c4ccb-6dda-4c59-bd26-a63514dafa2b" />
 </p>
