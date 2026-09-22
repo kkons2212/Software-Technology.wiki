@@ -2,7 +2,7 @@
 
 
 # Use Case Specification: UC01 - View POI Details
-<img width="341" height="642" alt="Ảnh chụp màn hình 2026-09-22 073704" src="https://github.com/user-attachments/assets/c766bdc4-bd2e-401a-a64f-b31756c55f9a" />
+<img width="1142" height="205" alt="Ảnh chụp màn hình 2026-09-22 073526" src="https://github.com/user-attachments/assets/d7c5c6d5-03a6-4363-a402-146137925251" />
 
 | Field | Description |
 | :--- | :--- |
@@ -65,4 +65,5 @@ The Visitor scans a QR code displayed at a Point of Interest (POI).
 
 The Visitor has viewed the POI information in the selected language and may have listened to the corresponding Audio Guide.
 
-<img width="1142" height="205" alt="Ảnh chụp màn hình 2026-09-22 073526" src="https://github.com/user-attachments/assets/d7c5c6d5-03a6-4363-a402-146137925251" />
+
+<img width="1648" height="775" alt="Ảnh chụp màn hình 2026-09-22 073220" src="https://github.com/user-attachments/assets/8f8ccc2c-330f-4682-b8a3-c5d9132943a0" />
