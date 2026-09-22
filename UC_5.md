@@ -20,7 +20,7 @@
 | :--- | :--- |
 | 1. Museum Staff selects a POI. | |
 | | 2. System displays POI information and current QR code status. . |
-| 3. Museum Staff selects Generate QR Code. .A1, . | |
+| 3. Museum Staff selects Generate QR Code. A1, A2 | |
 | | 4. System generates a unique QR code. . |
 | 5. Museum Staff reviews the generated QR code. | |
 | | 6. System displays QR code preview. |
