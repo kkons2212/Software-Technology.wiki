@@ -49,3 +49,14 @@
 * **E1.** The system cannot identify a valid POI from the scanned QR code. The system displays an error message indicating that the QR code is invalid or unavailable.
 * **E2.** The system cannot retrieve the POI information. The system displays an error message. The Visitor may retry loading the information or return to the previous page.
 * **E3.** The system cannot retrieve or play the Audio Guide. The system displays an error message.
+
+---
+
+## Trigger
+
+The Visitor scans a QR code displayed at a Point of Interest (POI).
+
+---
+## Post Conditions
+
+The Visitor has viewed the POI information in the selected language and may have listened to the corresponding Audio Guide.
