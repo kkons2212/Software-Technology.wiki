@@ -1,7 +1,7 @@
 # Use Case Specification: UC-02
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a0fde07a-a59e-44bb-8a4f-a389af192397" width="650" alt="UC-02 Use Case Diagram">
+  <img src="https://github.com/user-attachments/assets/95f0af27-94cc-44ed-8805-af5d073d5d02" width="650" alt="UC-02 Use Case Diagram">
 </p>
 
 ---
@@ -63,5 +63,5 @@
 ### Activity Diagram
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/182dcece-f134-4acd-b625-945fc9f4dd1b" width="600" alt="UC-02 Activity Diagram">
+  <img src="https://github.com/user-attachments/assets/552b1ee1-fa46-4703-9952-33fbff66b481" width="600" alt="UC-02 Activity Diagram">
 </p>
