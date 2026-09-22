@@ -10,7 +10,7 @@
 | :--- | :--- |
 | **Use Case Number:** | **UC-02** |
 | **Use Case Name:** | View Interactive Map & Recommended Routes |
-| **Actor(s):** | Visitor,Map Service Provider |
+| **Actor(s):** | Visitor|
 | **Maturity:** | Focused |
 | **Summary:** | Visitors view the museum's interactive map and receive recommended routes based on their last scanned QR code. |
 
