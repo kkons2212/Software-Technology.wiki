@@ -39,7 +39,7 @@
 | 1. Select the POI. | |
 | | 2.Detect and display the existing QR code with options to Download or Regenerate. |
 
-### A2. Visitor selects another language
+### A2. Regenerate QR Code
 | Actor Action | System Response |
 | :--- | :--- |
 | 1. Select Regenerate QR Code. | |
