@@ -9,7 +9,8 @@
 | **Use Case ID** |  |
 | **Use Case Name** | Generate & Manage QR Codes for POIs |
 | **Actor(s)** |Museum Staff / Administrator|
-| **Maturity** | Focused |
+| **Maturity**
+ | Focused |
 | **Summary** | The Museum Staff generates, views, downloads, and manages QR codes associated with Points of Interest (POIs). |
 
 ---
@@ -65,5 +66,5 @@ The Museum Staff selects a POI and requests to generate or manage its QR code.
 
 QR Code generation and download.
 
-
+<img width="819" height="717" alt="Swimlane for Order Fulfilment" src="https://github.com/user-attachments/assets/943f33a5-ed9b-45ef-b068-ab9ae413e9b4" />
 
