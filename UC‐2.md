@@ -22,7 +22,7 @@
 | :--- | :--- |
 | **1.** Visitor accesses the Map section or completes a QR code scan. **[A1]** | |
 | | **2.** The system retrieves the location marker of the last scanned QR code. |
-| | **3.** The system loads the interactive map via the Map Service Provider and displays the Visitor's current marker. **[E1]** |
+| | **3.** The system loads the interactive map  and displays the Visitor's current marker. **[E1]** |
 | | **4.** The system calculates and displays the recommended route to the next POI/exhibit. |
 | **5.** Visitor interacts with the map (zoom, pan, or tap on other POIs). | |
 | | **6.** The system updates the map view and displays a preview card for the selected POI. |
@@ -42,7 +42,7 @@
 
 ### Exception Paths
 
-* **E1:** At step 3, if the network connection fails or the Map Service Provider is unreachable, the system displays an error message *"Map data unavailable. Please check your network connection."* Returns to Basic Flow step 1.
+* **E1:** At step 3, if the network connection fails , the system displays an error message *"Map data unavailable. Please check your network connection."* Returns to Basic Flow step 1.
 
 ---
 
