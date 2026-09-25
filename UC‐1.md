@@ -11,7 +11,7 @@
 | **Actor(s)** | Visitor |
 | **Maturity** | Focused |
 | **Summary** | The Visitor scans a QR code to view detailed POI information in their preferred language and listen to the audio guide. |
-| **Reference: Bussiness rule** | 3. |
+| **Reference: Business rule** | 3. |
 
 ---
 
