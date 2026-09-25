@@ -11,7 +11,7 @@
 | **Actor(s)** | Visitor |
 | **Maturity** | Focused |
 | **Summary** | The Visitor scans a QR code to view detailed POI information in their preferred language and listen to the audio guide. |
-| **Trigger** | The Visitor scans a QR code displayed at a Point of Interest (POI). |
+| **Reference: Bussiness rule** | 3. |
 
 ---
 
