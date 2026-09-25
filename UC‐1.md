@@ -20,7 +20,7 @@
 | Actor Action | System Response |
 | :--- | :--- |
 | 1.The visitor selects preferred their language. | |
-| | 2.E1 Scan a QR code|
+| | 2.Scan a QR code|
 | 3.The system reads a QR code and identifies the corresponding POI. | |
 | | 4. The system retrieves the POI content in the selected language. .E2 |
 | 5. The Visitor views the POI information. | |
