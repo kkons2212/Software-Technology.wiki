@@ -13,6 +13,7 @@
 | **Actor(s):** | Visitor|
 | **Maturity:** | Focused |
 | **Summary:** | Visitors view the museum's interactive map and receive recommended routes based on their last scanned QR code. |
+| **Reference: Business rule** | 3. |
 
 ---
 
