@@ -29,3 +29,16 @@
 6. **System Health & Usage Monitoring:** Basic logging and monitoring interface to observe server loads, traffic, and visitor usage analytics.
 
 ---
+## 3. User Stories
+
+### Museum Visitor & Tourist
+* **US01 - Instant QR Code Access:** As a museum visitor, I want to scan QR codes placed at exhibits using my smartphone browser, so that I can immediately access localized content and audio guides without downloading an application.
+* **US02 - Interactive Map & Route Guidance:** As a museum visitor, I want to view an interactive map with recommended walking routes, so that I can easily navigate through rooms and locate specific exhibits.
+* **US03 - Multilingual Audio Guides:** As an international tourist, I want to read and listen to exhibit descriptions in my native language, so that I can fully understand the historical and cultural context of each artifact.
+
+### Museum Staff & Curator
+* **US04 - Content & Media Management:** As a museum staff member, I want to manage exhibit information, QR code mappings, and media files through an admin dashboard, so that visitor-facing content is always organized and up to date.
+* **US05 - AI Translation & Audio Review:** As a museum curator, I want to review and edit AI-generated text translations before they are pre-rendered into audio, so that the published guide maintains high translation accuracy.
+
+### System Administrator
+* **US06 - System Health & Analytics Monitoring:** As a system administrator, I want to monitor server load, traffic patterns, and visitor analytics on a dashboard, so that I can ensure system performance and reliability during peak operating hours.
