@@ -40,7 +40,7 @@
 | **6** | Admin clicks **"Add New POI"**, enters required details (Title, primary text description in Vietnamese, map coordinates), uploads images, and clicks **Save**. | — |
 | **7** | — | Validate input data (required fields, image format/size, coordinate boundaries). `[E1]` |
 | **8** | — | Upload image to Storage Service and write new POI record to Centralized Database. |
-| **9** | — | Automatically trigger background processing pipelines:<br>1) Trigger **UC-08: Auto-translate POI Content** (translates content into target languages).<br>2) Trigger **UC-09: Auto-generate & Cache Audio Files** (generates `.mp3` audio files). |
+| **9** | — | Automatically trigger background processing pipelines:<br>1) Trigger **UC-07: Auto-translate POI Content** (translates content into target languages).<br>2) Trigger **UC-08: Auto-generate & Cache Audio Files** (generates `.mp3` audio files). |
 | **10** | — | Display success notification: *"POI created successfully. Background translation and audio generation initiated."* |
 | **11** | — | Refresh and display updated POI list view. Use case ends. |
 
