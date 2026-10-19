@@ -1,4 +1,4 @@
-# UC-02: Manage Exhibits / POIs (CRUD)
+# UC-03: Manage Exhibits / POIs (CRUD)
 
 ## Document Metadata
   
