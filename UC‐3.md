@@ -9,7 +9,7 @@
 
 | Field | Details |
 | :--- | :--- |
-| **Use Case ID** | UC-02 |
+| **Use Case ID** | UC-03 |
 | **Use Case Name** | Manage Exhibits / POIs (CRUD) |
 | **Primary Actor** | Admin / Museum Staff |
 | **Maturity** | Focused |
