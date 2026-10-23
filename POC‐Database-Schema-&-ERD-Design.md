@@ -1,6 +1,5 @@
 # Database Schema & ERD Design (Smart Museum POC)
 
-> **Document:** Entity Relationship Diagram (ERD) and Database Specifications for the **Smart Museum — AI Audio Guide & Navigation (POC)** system.
 
 ---
 
