@@ -408,24 +408,8 @@ At the executive operational tier, the Visitor Telemetry & Infrastructure Health
 
 ### Epic 06: Operational Telemetry & Infrastructure Health Monitoring
 
-#### User Story 05.1: Real-time Visitor Density Heatmap (Real-time Visitor Density Heatmap)
 
-* **Description:** As an Operations Manager, I need to view real-time visitor density heatmaps across museum grounds to identify crowded zones and deploy staff accordingly.
-* **Priority:** Should have
-* **Story Point:** 5
-
-**Acceptance Criteria:**
-
-* The analytics dashboard renders a visual heatmap layer (Leaflet.heat) overlaid on the Cu Chi Tunnels site map.
-* Heatmap gradient reflects visitor concentration derived from recent GPS telemetry pings (green = low density, red/orange = high congestion).
-* Allows filtering heatmap data by preset time ranges (Today, Past 7 Days, Peak Hours).
-
-**Task List:**
-
-* Task 05.1.1 (Backend): Develop GET /api/v1/admin/analytics/heatmap aggregating telemetry coordinates within specified time windows.
-* Task 05.1.2 (Frontend): Integrate leaflet.heat plugin on the admin dashboard with smooth re-rendering capabilities.
-
-#### User Story 05.2: Exhibit Ranking, Dwell Times & Language Demographics (Top POIs, Dwell Time & Language Demographics)
+#### User Story 05.1: Exhibit Ranking, Dwell Times & Language Demographics (Top POIs, Dwell Time & Language Demographics)
 
 * **Description:** As an Administrator, I need statistical rankings of top-visited exhibits, average dwell times, and language breakdowns to evaluate exhibition impact.
 * **Priority:** Must have
@@ -439,10 +423,10 @@ At the executive operational tier, the Visitor Telemetry & Infrastructure Health
 
 **Task List:**
 
-* Task 05.2.1 (Backend): Develop GET /api/v1/admin/analytics/summary aggregating trigger events, session timestamps, and language codes.
-* Task 05.2.2 (Frontend): Build analytics dashboard charts using Recharts or Chart.js for rankings and demographic distributions.
+* Task 05.1.1 (Backend): Develop GET /api/v1/admin/analytics/summary aggregating trigger events, session timestamps, and language codes.
+* Task 05.1.2 (Frontend): Build analytics dashboard charts using Recharts or Chart.js for rankings and demographic distributions.
 
-#### User Story 05.3: Static Audio Storage Capacity Alert Thresholds (>85%) (Audio Cache Storage Threshold Warning)
+#### User Story 05.2: Static Audio Storage Capacity Alert Thresholds (>85%) (Audio Cache Storage Threshold Warning)
 
 * **Description:** As a System Administrator, I need automated alerts when static audio cache disk consumption exceeds 85% capacity, prompting timely pruning or storage expansion.
 * **Priority:** Must have
@@ -456,10 +440,10 @@ At the executive operational tier, the Visitor Telemetry & Infrastructure Health
 
 **Task List:**
 
-* Task 05.3.1 (Backend): Use Python's shutil.disk_usage to compute disk space percentages inside GET /api/v1/admin/system/health.
-* Task 05.3.2 (Frontend): Create dynamic visual storage progress bars changing color based on utilization percentages.
+* Task 05.2.1 (Backend): Use Python's shutil.disk_usage to compute disk space percentages inside GET /api/v1/admin/system/health.
+* Task 05.2.2 (Frontend): Create dynamic visual storage progress bars changing color based on utilization percentages.
 
-#### User Story 05.4: Telemetry Filtering & Structured Data Export (Telemetry Filtering & Data Export)
+#### User Story 05.3: Telemetry Filtering & Structured Data Export (Telemetry Filtering & Data Export)
 
 * **Description:** As an Administrator, I need to filter telemetry datasets by date ranges and export reports to CSV or JSON formats for archival and institutional reporting.
 * **Priority:** Should have
@@ -473,5 +457,5 @@ At the executive operational tier, the Visitor Telemetry & Infrastructure Health
 
 **Task List:**
 
-* Task 05.4.1 (Backend): Build GET /api/v1/admin/analytics/export streaming file downloads.
-* Task 05.4.2 (Frontend): Add Date Range Pickers and download buttons to the analytics toolbar.
+* Task 05.3.1 (Backend): Build GET /api/v1/admin/analytics/export streaming file downloads.
+* Task 05.3.2 (Frontend): Add Date Range Pickers and download buttons to the analytics toolbar.
