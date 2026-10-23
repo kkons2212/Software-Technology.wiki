@@ -119,7 +119,7 @@ At the executive operational tier, the Visitor Telemetry & Infrastructure Health
 
 * The system tracks consecutive failed login attempts per account.
 * If an account incurs 5 consecutive failed attempts, the system automatically locks the account for 15 minutes, rejecting subsequent login requests and displaying: "Account temporarily locked due to 5 failed attempts. Please retry after 15 minutes."
-* All failed attempts and lockout events are automatically logged into system security audit trails with client IP addresses and timestamps.
+* All failed attempts and lockout events are automatically logged into system security audit trails with timestamps.
 
 **Task List:**
 
